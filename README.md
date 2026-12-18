@@ -57,4 +57,4 @@ Data is AIS-derived and should be interpreted as maritime activity indicators ra
 
 ## Author
 
-Mathematical Statistics Student – Port Said University, Egypt.
+Ahmed Mohamed Mustafa Mohamed - Mathematical Statistics Student – Port Said University, Egypt.
